@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bone: #ebe7df;
+  --color-ink: #0f0f0d;
+  --color-ash: #8a867e;
+  --color-signal: #ff5b1f;
+  --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Brutalist version */
+  --color-paper: #f2f2ee;
+  --color-volt: #1f2bff;
+  --color-hazard: #e8ff00;
+  --font-anton: 'Anton', Impact, sans-serif;
+  --font-plex: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-times: 'Times New Roman', Times, serif;
+  --animate-tape: tape 22s linear infinite;
+  --animate-tape-rev: tape 22s linear infinite reverse;
+  --animate-blink: blink 1s steps(1) infinite;
+
+  @keyframes tape {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+ html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    background: var(--color-bone);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-variation-settings: 'wdth' 100;
+  }
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-ink);
+  }
+  @media (pointer: fine) {
+    html.has-cursor,
+    html.has-cursor a,
+    html.has-cursor button {
+      cursor: none;
+    }
+  }
+}
+
+@layer utilities {
+  .wide {
+    font-variation-settings: 'wdth' 125;
+  }
+  .narrow {
+    font-variation-settings: 'wdth' 62;
+  }
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
