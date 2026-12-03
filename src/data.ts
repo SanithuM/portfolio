@@ -11,7 +11,7 @@ export const profile = {
   socials: [
     { label: 'GitHub', href: 'https://github.com/sanithum' },
     { label: 'LinkedIn', href: 'https://linkedin.com/in/sanithumalhiru' },
-    { label: 'Read.cv', href: 'https://read.cv' },
+    { label: 'HackerRank', href: 'https://www.hackerrank.com/profile/easanithumalhiru' },
     { label: 'Résumé', href: './resume.pdf' },
   ],
 }
@@ -21,8 +21,8 @@ export const about =
 
 export const stats = [
   { value: '4', label: 'Years of CS at university' },
-  { value: '14', label: 'Projects shipped end to end' },
-  { value: '2', label: 'Internships in product teams' },
+  { value: '10', label: 'Project completed' },
+  { value: '10+', label: 'Tech certifications earned' },
 ]
 
 export const projects = [
@@ -78,7 +78,7 @@ export const toolbox = [
   {
     title: 'Data',
     note: 'Schemas first, queries second.',
-    items: ['PostgreSQL', 'MongoDB', 'Redis', 'SQLite'],
+    items: ['PostgreSQL', 'MongoDB', 'Firebase', 'SQLite'],
   },
   {
     title: 'Shipping',

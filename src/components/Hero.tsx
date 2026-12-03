@@ -51,7 +51,7 @@ export function Hero({ ready }: { ready: boolean }) {
         <a href="#" className="col-span-1 text-sm font-semibold md:col-span-3" onClick={(e) => (e.preventDefault(), scrollToId('top'))}>
           {profile.first[0]}
           {profile.last[0]}
-          <sup className="ml-0.5 font-mono text-[9px] text-ash">©25</sup>
+          <sup className="ml-0.5 font-mono text-[9px] text-ash">©26</sup>
         </a>
         <p className="hidden font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-ash md:col-span-4 md:block">
           {profile.role}
